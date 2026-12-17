@@ -1,7 +1,9 @@
 workflow: GitHubFlow/v1
 
-branches:
-  main:
-    mode: ContinuousDeployment
-    label: ''
-    increment: Patch
+calculation:
+  branches:
+    main:
+      mode: ContinuousDeployment
+      label: ''
+      increment: Patch
+output: {}
